@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Full-Stack Developer Portfolio</title>
+    <meta name="description" content="Welcome to the portfolio of [Your Name], a passionate Full-Stack Web Developer specializing in .NET and modern web technologies.">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">Moamen Atef</div>
+            <nav role="navigation">
+                <button id="hamburger-menu" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="container">
+            <h2>About Me</h2>
+            <p>
+                Hello! My name is Moamen Atef, and I am a dedicated web developer with a strong foundation.
+                I am passionate about web development and currently focusing on becoming a 
+                Full-Stack Developer within the .NET ecosystem. I'm building my skills 
+                through practical projects and professional certifications like the 
+                Microsoft Full-Stack Developer certificate on Coursera.
+            </p>
+        </section>
+
+        <section id="projects" class="container">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <h3>Project One: Pharmacy System</h3>
+                    <p>A complete pharmacy management system built as part of my graduation project, featuring inventory, sales, and user management.</p>
+                </article>
+
+                <article class="project-card">
+                    <h3>Project Two: E-commerce Site</h3>
+                    <p>A full-stack e-commerce website built with ASP.NET Core and React, featuring a product catalog, shopping cart, and payment integration.</p>
+                </article>
+                
+                <article class="project-card">
+                    <h3>Project Three: Cloud-Native App</h3>
+                    <p>A simple serverless application deployed on Microsoft Azure, exploring cloud functions and scalable database solutions.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" class="container">
+            <h2>My Skills</h2>
+            <ul class="skills-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript (ES6+)</li>
+                <li>.NET Core</li>
+                <li>ASP.NET</li>
+                <li>C#</li>
+                <li>Microsoft Azure</li>
+                <li>SQL Server</li>
+                <li>Git</li>
+            </ul>
+        </section>
+
+        <section id="contact" class="container">
+            <h2>Contact Me</h2>
+            <form id="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <div id="form-error" class="form-error-message" aria-live="polite"></div>
+                
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Moamen Atef. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
